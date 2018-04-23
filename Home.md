@@ -5,11 +5,14 @@ In this project, I want to create a market data and trading simulator. There wil
 
 To start with, I have created a monte carlo market data simulator, implemented as a Reactor publisher. There are unit tests to run the simulator. More to come soon!
 
+# DONE
+1. Monte Carlo Simulator, producing based level 1 market data
+2. Webflux controller to display ThymeLeaf page and to stream data via a web socket
+3. Thymeleaf page that displays the streaming market data
+
 # TODO
-1. All the web stuff
-2. The trade engine
+1. Everything not mentioned above! This is a work in progress and very early stages :)
 
 # How To Run
-* (See TODO list. At the moment, only unit tests are in place for running. The web app is not there yet...)
 1. Execute the Maven goal "spring-boot:run"
 2. Open http://localhost:8080/ in your browser to view the web app
