@@ -9,6 +9,9 @@ The tech stack is as follows:
 * Reactor Core
 * MongoDB (embedded, reactive)
 * Netty (embedded)
+* Spring Data
+* Lombok
+* Maven
 
 The application is a monte carlo simulator for equity market data price series. You can create configurations for the simulator (persisted to MongoDB), then run a specific configuration as a monte carlo simulator. Using the reactive framework, the simulated data will stream to the web browser.
 
@@ -17,6 +20,9 @@ The application is a monte carlo simulator for equity market data price series. 
 2. Improve monte carlo model
 3. Pretty-up the web UI
 
-# How To Run
+# How To Run (assumes Maven is installed)
 1. Execute the Maven goal "spring-boot:run"
 2. Open http://localhost:8080/ in your browser to view the web app
+
+If running from an IDE, you will want plugins for Lombok and Spring Boot.
+
